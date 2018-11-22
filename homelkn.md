@@ -1,1 +1,0 @@
-![Hallo](https://www.luebbe.de/cache/media/images/detail_product/images/ausgabe/1/0/8/2/8/9/8/dd0779889100fa11.jpeg)
