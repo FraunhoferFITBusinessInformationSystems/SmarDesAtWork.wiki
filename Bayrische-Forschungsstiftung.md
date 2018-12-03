@@ -1,3 +1,5 @@
+![Project Group Business Information Systems Engineering of the Fraunhofer FIT](https://fim-rc.de/wp-content/uploads/logo_fraunhofer.svg)
+
 ![Fraunhofer IPA](https://www.ipa.fraunhofer.de/content/dam/ipa/ipa.svg)
 
 ![CamLine](https://www.camline.com/fileadmin/templates/img/camline-logo.png)
