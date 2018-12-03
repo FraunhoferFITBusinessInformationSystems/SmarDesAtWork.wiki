@@ -1,3 +1,3 @@
-![Vogler Engineering](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjxhbXquoPfAhULLewKHfarBEgQjRx6BAgBEAU&url=https%3A%2F%2Fde-de.facebook.com%2Fpages%2Fcategory%2FSoftware-Company%2FVogler-Engineering-GmbH-130703166957612%2F&psig=AOvVaw1OGz9CDVTsfcyy9n68hIde&ust=1543919582749327)
+![Vogler Engineering](https://www.directupload.net/file/d/5290/dbv4r7ko_jpg.htm)
 
 ![Bayrische Forschungsstifung](https://www.bayfor.org/mount_media/images/veranstaltungen/news_bildupload1a_081020Logo_BFS_neu_0de9cf2de91fb5193662edeaf8f4318e.jpg)
