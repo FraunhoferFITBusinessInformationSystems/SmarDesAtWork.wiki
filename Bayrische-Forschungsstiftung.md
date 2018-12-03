@@ -1,3 +1,5 @@
+![Dietz](https://www.dietz.eu/wp-content/uploads/2018/05/dietz-logo-75.svg)
+
 ![Project Group Business Information Systems Engineering of the Fraunhofer FIT](https://fim-rc.de/wp-content/uploads/logo_fraunhofer.svg)
 
 ![Fraunhofer IPA](https://www.ipa.fraunhofer.de/content/dam/ipa/ipa.svg)
