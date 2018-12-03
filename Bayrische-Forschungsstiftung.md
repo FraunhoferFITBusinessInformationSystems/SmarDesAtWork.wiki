@@ -1,6 +1,6 @@
-![Bayrische Kunststoffwerke](https://www.bkw-selb.de/bkw_cms/wp-content/uploads/2015/03/bkw-logo-300x33.png)
+![Bayrische Kunststoffwerke](https://www.bkw-selb.de/bkw_cms/wp-content/uploads/2015/03/bkw-logo-300x33.png) 
 
-![Dietz](https://www.dietz.eu/wp-content/uploads/2018/05/dietz-logo-75.svg)
+![Dietz](https://www.dietz.eu/wp-content/uploads/2018/05/dietz-logo-75.svg) {:height="50%" width="50%"}
 
 ![Project Group Business Information Systems Engineering of the Fraunhofer FIT](https://fim-rc.de/wp-content/uploads/logo_fraunhofer.svg)
 
