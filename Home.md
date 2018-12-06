@@ -1,1 +1,1 @@
-Welcome to the SmarDeSatWork wiki!
+Welcome to the SmarDesAtWork wiki!
